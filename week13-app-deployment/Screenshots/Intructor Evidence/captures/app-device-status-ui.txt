@@ -1,0 +1,17 @@
+Source: Intune > ACME-Notepad++-ARM64 > Device install status
+Capture date: November 7, 2026 (America/Chicago)
+Method: visible UI table text, with column/value labels retained below. No backend/API extraction.
+
+Device name: CVNP1601_SWOS
+Device platform: Windows 10.0.26200.9711
+App version: 8.9.8.1
+Status: Installed
+Status details: [blank]
+Filter: [blank; column hidden after initial review]
+Last modified time: 11/06/2026, 09:11 PM
+
+The portal does not declare the timezone of this displayed Last modified time. It is not labeled Last check-in.
+Visible notice: This report may be delayed in showing the most recent information.
+Count: 1 item
+
+UPN and private identifiers were excluded. Device platform and Filter were hidden to simplify the final image. The image truncates the final time column; this text retains its full visible value from the table.

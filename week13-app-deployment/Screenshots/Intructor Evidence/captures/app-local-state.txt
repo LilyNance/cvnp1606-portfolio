@@ -1,0 +1,18 @@
+﻿Path D: actual postdeployment endpoint check
+CapturedAt: 2026-11-07T07:01:33.5230638-06:00
+DeviceAlias: CVNP1601_SWOS
+
+Command: Test-Path -LiteralPath 'C:\Program Files\Notepad++\notepad++.exe' -PathType Leaf
+DetectionExists: True
+FileVersion: 8.9.8.1
+ProductVersion: 8.9.8.1
+
+Command: Get-Service -Name IntuneManagementExtension
+Name      : IntuneManagementExtension
+Status    : Running
+StartType : Automatic
+
+Command: Read Notepad++ entries in the two HKLM Uninstall registry paths
+DisplayName    : Notepad++ (ARM 64-bit)
+DisplayVersion : 8.9.8.1
+Publisher      : Notepad++ Team

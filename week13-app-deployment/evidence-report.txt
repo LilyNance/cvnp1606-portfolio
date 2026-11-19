@@ -1,0 +1,22 @@
+﻿=== CVNP1606-W13 Evidence Report ===
+Generated: 2026-11-19 11:09:48
+Host: CVNP1606-LAB
+
+[INSTALLED APPLICATIONS]
+  Microsoft Visual C++ 2022 X64 Minimum Runtime - 14.40.33816 - 14.40.33816
+  Microsoft Visual C++ 2022 X86 Minimum Runtime - 14.40.33816 - 14.40.33816
+  Microsoft Visual C++ 2022 X86 Additional Runtime - 14.40.33816 - 14.40.33816
+  Microsoft Visual C++ 2022 X64 Additional Runtime - 14.40.33816 - 14.40.33816
+  VMware Tools - 13.1.0.0
+
+[INTUNE IME LOG]
+  IME log NOT FOUND
+
+[REQUIRED FILES]
+  app-deployment-worksheet.md : FOUND
+  change-control-note.md : FOUND
+  README.md : FOUND
+  m365-apps-config-summary.md : FOUND
+  ai-disclosure.md : FOUND
+
+Commit evidence-report.txt to GitHub.

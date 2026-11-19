@@ -1,0 +1,116 @@
+ACME-Notepad++-ARM64 | Properties
+Client Apps
+Overview
+Manage
+Properties
+Monitor
+Device install status
+User install status
+Relationship viewer
+Selected
+Add or remove favorites by pressing Cmd+Shift+F
+App information
+Edit
+Name
+ACME-Notepad++-ARM64
+Description
+
+CVNP1606 Week 13 lab deployment. Notepad++ 8.9.8.1 ARM64 from the official publisher, packaged with Microsoft Content Prep Tool. Required only for ACME-Pilot-Devices.
+
+Publisher
+Notepad++
+App Version
+8.9.8.1
+Category
+No Category
+Show this as a featured app
+No
+Information URL
+https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.9.8.1
+Privacy URL
+No Privacy URL
+Developer
+No Developer
+Owner
+No Owner
+Notes
+No Notes
+Logo
+No Logo
+Program
+Edit
+Install command
+npp.8.9.8.1.Installer.arm64.exe /S
+Install script
+-
+Uninstall command
+"C:\Program Files\Notepad++\uninstall.exe" /S
+Uninstall script
+-
+Installation time required (mins)
+60
+Allow available uninstall
+No
+Install behavior
+System
+Device restart behavior
+No specific action
+Return codes
+0 Success
+1707 Success
+3010 Soft reboot
+1641 Hard reboot
+1618 Retry
+Requirements
+Edit
+Check operating system architecture
+arm64
+Minimum operating system
+Windows 11 24H2
+Disk space required (MB)
+No Disk space required (MB)
+Physical memory required (MB)
+No Physical memory required (MB)
+Minimum number of logical processors required
+No Minimum number of logical processors required
+Minimum CPU speed required (MHz)
+No Minimum CPU speed required (MHz)
+Additional requirement rules
+No Additional requirement rules
+Detection rules
+Edit
+Rules format
+Manually configure detection rules
+Detection rules
+File C:\Program Files\Notepad++
+Dependencies
+Edit
+Dependencies
+No Dependencies
+Supersedence
+Edit
+Supersedence
+No Supersedence
+Assignments
+Edit
+Group mode
+Group
+Filter mode
+Filter
+End user notifications
+Availability
+Installation deadline
+Restart grace period
+Delivery optimization priority
+Required
+Included
+ACME-Pilot-Devices
+None
+None
+Show all toast notifications
+As soon as possible
+As soon as possible
+Disabled
+Content download in background
+Available for enrolled devices
+Uninstall

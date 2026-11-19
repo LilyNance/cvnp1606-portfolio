@@ -1,0 +1,24 @@
+Selected fields from the actual Windows package-provenance.json. Original receipt retained in the instructor workspace. Signer subject containing an email address omitted from this distributed extract.
+
+DeviceAlias: CVNP1601_SWOS
+Started: 2026-11-06T13:45:21.5224442-06:00
+Finished: 2026-11-06T13:45:33.0701330-06:00
+Completed: True
+Action: Package official ARM64 installer only; no app installation, assignment or deployment
+InstallerVersionFromRelease: 8.9.8.1
+InstallerTargetFromOfficialAssetName: ARM64
+InstallerSourceUrl: https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.8.1/npp.8.9.8.1.Installer.arm64.exe
+InstallerExpectedSHA256: a53c5116b55ac93fedd7808e71096badecbf10a55f2be9b28b741591b8917a73
+InstallerSHA256: a53c5116b55ac93fedd7808e71096badecbf10a55f2be9b28b741591b8917a73
+InstallerSignatureStatus: Valid
+ToolSourceUrl: https://raw.githubusercontent.com/microsoft/Microsoft-Win32-Content-Prep-Tool/master/IntuneWinAppUtil.exe
+ToolSHA256: c1ba45b5cb939e84af064bb7ff4b38fb3dfe33c8dc1078fd9b157672eae671f6
+ToolSignatureStatus: Valid
+ToolFileVersion: 6.2509.50.0
+PackagingExitCode: 0
+PackageFile: npp.8.9.8.1.Installer.arm64.intunewin
+PackageBytes: 6547261
+PackageSHA256: ca19aff504de26e64e939fa34237c9303cb97b5b05f6b53dc068890132729516
+Tool reported CLI version: 1.8.7.0
+
+The Mac review recomputed and matched all three source file hashes and checked the package ZIP CRC. Authenticode statuses above were recorded by Windows; no Windows binary was executed on the Mac. No Notepad++ installation or Intune deployment is established by this packaging result.

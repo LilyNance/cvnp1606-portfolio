@@ -1,0 +1,30 @@
+Original Windows tool output decoded from UTF-16 to UTF-8. Private user folder and temporary identifiers replaced with labeled placeholders; technical messages retained.
+
+INFO   Validating parameters
+INFO   Validated parameters within 9 milliseconds
+INFO   Compressing the source folder 'C:\Users\Public\Documents\PathD-Win32-Prep-20261106-134521\Source' to 'C:\Users\[USER]\AppData\Local\Temp\[TEMP-ID]\IntuneWinPackage\Contents\IntunePackage.intunewin'
+INFO   Calculated size for folder 'C:\Users\Public\Documents\PathD-Win32-Prep-20261106-134521\Source' is 6632744 within 8 milliseconds
+INFO   Compressed folder 'C:\Users\Public\Documents\PathD-Win32-Prep-20261106-134521\Source' successfully within 378 milliseconds
+INFO   Checking file type
+INFO   Checked file type within 0 milliseconds
+INFO   Encrypting file 'C:\Users\[USER]\AppData\Local\Temp\[TEMP-ID]\IntuneWinPackage\Contents\IntunePackage.intunewin'
+INFO   'C:\Users\[USER]\AppData\Local\Temp\[TEMP-ID]\IntuneWinPackage\Contents\IntunePackage.intunewin' has been encrypted successfully within 94 milliseconds
+INFO   Computing SHA256 hash for C:\Users\[USER]\AppData\Local\Temp\[TEMP-ID]\IntuneWinPackage\Contents\[TEMP-ID]
+INFO   Computed SHA256 hash for 'C:\Users\[USER]\AppData\Local\Temp\[TEMP-ID]\IntuneWinPackage\Contents\[TEMP-ID]' within 24 milliseconds
+INFO   Computing SHA256 hash for C:\Users\[USER]\AppData\Local\Temp\[TEMP-ID]\IntuneWinPackage\Contents\IntunePackage.intunewin
+INFO   Computed SHA256 hash for C:\Users\[USER]\AppData\Local\Temp\[TEMP-ID]\IntuneWinPackage\Contents\IntunePackage.intunewin within 35 milliseconds
+INFO   Copying encrypted file from 'C:\Users\[USER]\AppData\Local\Temp\[TEMP-ID]\IntuneWinPackage\Contents\[TEMP-ID]' to 'C:\Users\[USER]\AppData\Local\Temp\[TEMP-ID]\IntuneWinPackage\Contents\IntunePackage.intunewin'
+INFO   File 'C:\Users\[USER]\AppData\Local\Temp\[TEMP-ID]\IntuneWinPackage\Contents\IntunePackage.intunewin' got updated successfully within 7 milliseconds
+INFO   Generating detection XML file 'C:\Users\[USER]\AppData\Local\Temp\[TEMP-ID]\IntuneWinPackage\Metadata\Detection.xml'
+INFO   Generated detection XML file within 279 milliseconds
+INFO   Compressing folder 'C:\Users\[USER]\AppData\Local\Temp\[TEMP-ID]\IntuneWinPackage' to 'C:\Users\Public\Documents\PathD-Win32-Prep-20261106-134521\Output\npp.8.9.8.1.Installer.arm64.intunewin'
+INFO   Calculated size for folder 'C:\Users\[USER]\AppData\Local\Temp\[TEMP-ID]\IntuneWinPackage' is 6546855 within 3 milliseconds
+INFO   Compressed folder 'C:\Users\[USER]\AppData\Local\Temp\[TEMP-ID]\IntuneWinPackage' successfully within 160 milliseconds
+INFO   Removing temporary files
+INFO   Removed temporary files within 6 milliseconds
+INFO   File 'C:\Users\Public\Documents\PathD-Win32-Prep-20261106-134521\Output\npp.8.9.8.1.Installer.arm64.intunewin' has been generated successfully
+
+
+
+INFO   Done!!!
+
