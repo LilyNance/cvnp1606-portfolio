@@ -1,0 +1,31 @@
+ACME-BitLocker-Review — saved policy review
+Source: Intune > Endpoint security > Disk encryption > ACME-BitLocker-Review.
+Reopened Edit Configuration settings and Edit Assignments on 2026-11-05; closed both without saving changes.
+This is a transcription of selected visible controls, not a native policy export or endpoint output.
+
+Require Device Encryption: Enabled (saved Properties view)
+Choose drive encryption method and cipher strength: Enabled
+Operating system drives: XTS-AES 256-bit
+Fixed data drives: XTS-AES 256-bit
+Removable data drives: AES-CBC 128-bit (default)
+Require additional authentication at startup: Enabled
+Allow BitLocker without a compatible TPM: False
+Configure TPM startup: Require TPM
+Configure TPM startup key: Allow startup key with TPM
+Configure TPM startup PIN: Allow startup PIN with TPM
+Configure TPM startup key and PIN: Allow startup key and PIN with TPM
+Choose how BitLocker-protected operating system drives can be recovered: Enabled
+Allow data recovery agent: True
+Configure user storage of BitLocker recovery information: Require 48-digit recovery password
+OSRecoveryKeyUsageDropDown_Name: Do not allow 256-bit recovery key
+Omit recovery options from the BitLocker setup wizard: False
+Save BitLocker recovery information to AD DS for operating system drives: True
+Do not enable BitLocker until recovery information is stored to AD DS for operating system drives: True
+Configure storage of BitLocker recovery information to AD DS: Store recovery passwords and key packages
+
+Included group: ACME-Autopilot; Active; 0 devices, 0 users; Include.
+No assignment filter; no excluded groups in saved Properties.
+Device result counts: Succeeded 0, Error 0, Conflict 0, Not applicable 0, In Progress 0.
+
+Scope: empty review group. This evidence does not establish encryption, TPM compatibility, recovery-password generation or recovery backup on either enrolled VM.
+The AD DS wording above is preserved exactly as the current portal labels it. See capture-notes.md for the documented Entra join context. No recovery key was displayed or exported.

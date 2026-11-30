@@ -1,0 +1,158 @@
+Captured: 2026-11-03T15:45:31.723Z
+Source: Chrome extension; reopened Microsoft Intune ACME-Firewall-Baseline Properties.
+Scope: isolated ATCC lab; ACME-Pilot-Devices (one lab VM).
+This is visible saved-policy text, not endpoint output. No device result exists in the zero-count chart.
+
+ACME-Firewall-Baseline
+Windows Firewall
+Delete
+Device and user check-in status
+Succeeded
+0
+Error
+0
+Conflict
+0
+Not applicable
+0
+In Progress
+0
+View report
+Device assignment status
+This report shows all the devices that are targeted by the policy, including devices in a pending policy assignment state. ​
+Per setting status
+View the configuration status of each setting for this policy across all devices and users.
+Properties
+Basics
+Edit
+Name
+ACME-Firewall-Baseline
+Description
+CVNP1606 Week 14 pilot baseline: enable Domain, Private and Public firewalls, block default inbound connections and log dropped traffic. Isolated lab devices only.
+Platform
+Windows
+Assignments
+Edit
+Included groups
+Group
+Status
+Filter
+Filter mode
+ACME-Pilot-Devices
+Active
+None
+None
+Excluded groups
+Group
+Status
+No results.
+Scope tags
+Edit
+Selected tags
+Default
+Configuration settings
+Edit
+Firewall
+The Firewall configuration service provider configures the Windows Defender Firewall global settings, per profile settings, as well as the desired set of custom rules to be enforced on the device. Using the Firewall CSP the IT admin can now manage non-domain devices, and reduce the risk of network security threats across all systems connecting to the corporate network.
+Enable Domain Network Firewall
+True
+Allow Local Ipsec Policy Merge
+True
+Log File Path
+%systemroot%\system32\LogFiles\Firewall\pfirewall.log
+Disable Stealth Mode
+False
+Auth Apps Allow User Pref Merge
+True
+Enable Log Dropped Packets
+Enable Logging Of Dropped Packets
+Shielded
+False
+Default Outbound Action
+Allow
+Disable Inbound Notifications
+False
+Log Max File Size
+1024
+Disable Unicast Responses To Multicast Broadcast
+False
+Enable Log Ignored Rules
+Disable Logging Of Ignored Rules
+Global Ports Allow User Pref Merge
+True
+Default Inbound Action for Domain Profile
+Block
+Disable Stealth Mode Ipsec Secured Packet Exemption
+True
+Allow Local Policy Merge
+True
+Enable Log Success Connections
+Disable Logging Of Successful Connections
+Enable Private Network Firewall
+True
+Enable Log Ignored Rules
+Disable Logging Of Ignored Rules
+Log Max File Size
+1024
+Default Inbound Action for Private Profile
+Block
+Disable Unicast Responses To Multicast Broadcast
+False
+Log File Path
+%systemroot%\system32\LogFiles\Firewall\pfirewall.log
+Disable Stealth Mode
+False
+Enable Log Success Connections
+Disable Logging Of Successful Connections
+Global Ports Allow User Pref Merge
+True
+Enable Log Dropped Packets
+Enable Logging Of Dropped Packets
+Allow Local Ipsec Policy Merge
+True
+Disable Stealth Mode Ipsec Secured Packet Exemption
+True
+Disable Inbound Notifications
+False
+Shielded
+False
+Allow Local Policy Merge
+True
+Default Outbound Action
+Allow
+Auth Apps Allow User Pref Merge
+True
+Enable Public Network Firewall
+True
+Enable Log Dropped Packets
+Enable Logging Of Dropped Packets
+Enable Log Ignored Rules
+Disable Logging Of Ignored Rules
+Log Max File Size
+1024
+Disable Stealth Mode
+False
+Default Outbound Action
+Allow
+Disable Inbound Notifications
+False
+Disable Stealth Mode Ipsec Secured Packet Exemption
+True
+Shielded
+False
+Allow Local Policy Merge
+True
+Auth Apps Allow User Pref Merge
+True
+Log File Path
+%systemroot%\system32\LogFiles\Firewall\pfirewall.log
+Default Inbound Action for Public Profile
+Block
+Disable Unicast Responses To Multicast Broadcast
+False
+Global Ports Allow User Pref Merge
+True
+Enable Log Success Connections
+Disable Logging Of Successful Connections
+Allow Local Ipsec Policy Merge
+True

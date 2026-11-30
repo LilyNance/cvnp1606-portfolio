@@ -1,0 +1,12 @@
+﻿Device alias: CVNP1601_SWOS
+Captured: 2026-11-06T13:45:33.1996851-06:00
+Command: Get-NetFirewallProfile -PolicyStore ActiveStore
+
+Name    Enabled DefaultInboundAction DefaultOutboundAction LogBlocked
+----    ------- -------------------- --------------------- ----------
+Domain     True                Block                 Allow       True
+Private    True                Block                 Allow       True
+Public     True                Block                 Allow       True
+
+
+

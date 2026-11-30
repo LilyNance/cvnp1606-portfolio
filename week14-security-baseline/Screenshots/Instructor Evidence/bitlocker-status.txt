@@ -1,0 +1,9 @@
+﻿Device alias: CVNP1601_SWOS
+Captured: 2026-11-05T18:02:24.5762957-06:00
+
+MountPoint   VolumeStatus ProtectionStatus EncryptionMethod
+----------   ------------ ---------------- ----------------
+C:         FullyDecrypted              Off             None
+
+
+

@@ -1,0 +1,71 @@
+﻿Device alias: CVNP1601_SWOS
+Captured: 2026-11-05T18:02:24.5762957-06:00
+
+
+AMEngineVersion                  : 1.1.26100.4
+AMProductVersion                 : 4.18.26100.4
+AMRunningMode                    : Normal
+AMServiceEnabled                 : True
+AMServiceVersion                 : 4.18.26100.4
+AntispywareEnabled               : True
+AntispywareSignatureAge          : 0
+AntispywareSignatureLastUpdated  : 11/5/2026 12:21:14 AM
+AntispywareSignatureVersion      : 1.463.137.0
+AntivirusEnabled                 : True
+AntivirusSignatureAge            : 0
+AntivirusSignatureLastUpdated    : 11/5/2026 12:21:14 AM
+AntivirusSignatureVersion        : 1.463.137.0
+BehaviorMonitorEnabled           : True
+ComputerID                       : [ID REDACTED]
+ComputerState                    : 0
+ConfigurationProtection          : 0
+DefenderSignaturesOutOfDate      : False
+DeviceControlDefaultEnforcement  : 
+DeviceControlPoliciesLastUpdated : 12/31/1600 6:00:00 PM
+DeviceControlState               : Disabled
+FullScanAge                      : 4294967295
+FullScanEndTime                  : 
+FullScanOverdue                  : False
+FullScanRequired                 : False
+FullScanSignatureVersion         : 
+FullScanStartTime                : 
+InitializationProgress           : ServiceStartedSuccessfully
+IoavProtectionEnabled            : True
+IsTamperProtected                : False
+IsVirtualMachine                 : False
+LastFullScanSource               : 0
+LastQuickScanSource              : 2
+NISEnabled                       : True
+NISEngineVersion                 : 1.1.26100.4
+NISSignatureAge                  : 0
+NISSignatureLastUpdated          : 11/5/2026 12:21:14 AM
+NISSignatureVersion              : 1.463.137.0
+OnAccessProtectionEnabled        : True
+ProductStatus                    : 524288
+QuickScanAge                     : 1
+QuickScanEndTime                 : 11/4/2026 4:36:34 AM
+QuickScanOverdue                 : False
+QuickScanSignatureVersion        : 1.463.116.0
+QuickScanStartTime               : 11/4/2026 3:23:18 AM
+RealTimeProtectionEnabled        : True
+RealTimeScanDirection            : 0
+RebootRequired                   : False
+SmartAppControlExpiration        : 
+SmartAppControlState             : Off
+TamperProtectionSource           : E3 transition
+TroubleShootingDailyMaxQuota     : 
+TroubleShootingDailyQuotaLeft    : 
+TroubleShootingEndTime           : 
+TroubleShootingExpirationLeft    : 
+TroubleShootingMode              : 
+TroubleShootingModeSource        : 
+TroubleShootingQuotaResetTime    : 
+TroubleShootingStartTime         : 
+PSComputerName                   : 
+CimClass                         : ROOT/Microsoft/Windows/Defender:MSFT_MpComputerStatus
+CimInstanceProperties            : {AMEngineVersion, AMProductVersion, AMRunningMode, AMServiceEnabled...}
+CimSystemProperties              : Microsoft.Management.Infrastructure.CimSystemProperties
+
+
+
+

@@ -1,0 +1,28 @@
+﻿=== CVNP1606-W14 Evidence Report ===
+Generated : 2026-11-30 11:46:05
+Host      : CVNP1606-LAB
+
+[DEFENDER STATUS]
+  AntivirusEnabled          : True
+  RealTimeProtectionEnabled : True
+  AMRunningMode             : Normal
+  AntivirusSignatureAge     : 0 day(s)
+  NISSignatureAge           : 0 day(s)
+  QuickScanAge              : 0 day(s)
+
+[FIREWALL PROFILES]
+  Domain       Enabled: True  DefaultInbound: NotConfigured
+  Private      Enabled: True  DefaultInbound: NotConfigured
+  Public       Enabled: True  DefaultInbound: NotConfigured
+
+[BITLOCKER]
+
+[REQUIRED FILES]
+  defender-status.txt : FOUND (2974 bytes)
+  firewall-status.txt : FOUND (937 bytes)
+  baseline-variance-note.md : FOUND (2751 bytes)
+  bitlocker-sop.md : FOUND (3040 bytes)
+  redaction-checklist.md : FOUND (1469 bytes)
+  README.md : FOUND (8458 bytes)
+
+Commit this file (evidence-report.txt) to your GitHub repo under week14-security-baseline/.
