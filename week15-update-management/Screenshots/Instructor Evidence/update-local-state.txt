@@ -1,0 +1,19 @@
+﻿Device alias: CVNP1601_SWOS
+Captured: 2026-11-05T18:02:24.5762957-06:00
+
+HotFixID  Description     InstalledOn          
+--------  -----------     -----------          
+KB5127647 Security Update 11/2/2026 12:00:00 AM
+KB5127648 Security Update 11/2/2026 12:00:00 AM
+KB5127690 Update          11/2/2026 12:00:00 AM
+KB5095189 Update          8/14/2026 12:00:00 AM
+KB5054156 Update          3/6/2026 12:00:00 AM 
+
+
+
+Name      Status StartType
+----      ------ ---------
+wuauserv Stopped    Manual
+
+
+

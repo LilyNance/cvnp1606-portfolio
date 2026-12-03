@@ -1,0 +1,12 @@
+Update,Update type,Release date,Devices on this update,% of all devices
+2026-08 B,Monthly security update,08/11/2026,1,50.00%
+2026-08 D,Monthly non security update,08/27/2026,0,0.00%
+2026-09 B,Monthly security update,09/08/2026,0,0.00%
+2026-09 D,Monthly non security update,09/22/2026,0,0.00%
+2026-09 OOB,Out of band security update,09/14/2026,0,0.00%
+2026-09 OOB,Out of band non security update,09/14/2026,0,0.00%
+2026-09 OOB,Out of band non security update,09/14/2026,0,0.00%
+2026-10 B,Monthly security update,10/13/2026,1,50.00%
+2026-10 D,Monthly non security update,10/28/2026,0,0.00%
+Older releases,,,0,0.00%
+Total devices,,,2,100.00%

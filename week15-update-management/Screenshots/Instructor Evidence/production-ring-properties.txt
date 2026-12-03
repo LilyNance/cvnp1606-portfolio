@@ -1,0 +1,109 @@
+Captured: 2026-11-05T20:09:34.785Z
+Source: reopened ACME-Ring-2-Standard properties; isolated ATCC lab. All deferrals, deadlines and grace periods are days. ACME-Standard has zero devices; ACME-Pilot-Devices excluded.
+
+ACME-Ring-2-Standard
+Update ring for Windows 10 and later
+Delete
+Pause
+Resume
+Extend
+Uninstall
+Essentials
+Press [Command - C] to copy
+Created
+11/05/26, 02:08:56 PM
+CMD+C to copy
+Copy to clipboard the value for Created 11/05/26, 02:08:56 PM
+Last modified
+11/05/26, 02:08:56 PM
+CMD+C to copy
+Copy to clipboard the value for Last modified 11/05/26, 02:08:56 PM
+Groups assigned
+2
+CMD+C to copy
+Copy to clipboard the value for Groups assigned 2
+Feature
+Running
+CMD+C to copy
+Copy to clipboard the value for Feature Running
+Quality
+Running
+CMD+C to copy
+Copy to clipboard the value for Quality Running
+Device and user check-in status
+Succeeded
+0
+Error
+0
+Conflict
+0
+Not applicable
+0
+View report
+Device assignment status
+This report shows all the devices that are targeted by the policy, including devices in a pending policy assignment state.
+Per setting status
+View the configuration status of each setting for this policy across all devices and users.
+Properties
+Basics
+Edit
+Name
+ACME-Ring-2-Standard
+Description
+CVNP1606 Week 15 standard ring review. Empty ACME-Standard group; pilot excluded. Quality deferral 7 days; feature deferral 30 days; quality deadline 3 days; grace period 2 days.
+Update ring settings
+Edit
+Update settings
+Microsoft product updates
+Allow
+Windows drivers
+Allow
+Quality update deferral (days)
+7
+Feature update deferral (days)
+30
+Upgrade Windows 10 to Windows 11
+No
+Feature update uninstall period
+10
+Servicing channel
+General Availability channel
+User experience settings
+Automatic update behavior
+Auto install at maintenance time
+Active hours start
+8 AM
+Active hours end
+5 PM
+Option to pause Windows updates
+Enable
+Option to check for Windows updates
+Enable
+Change notification update level
+Use the default Windows Update notifications
+Use deadline settings
+Allow
+Deadline for feature updates
+14
+Deadline for quality updates
+3
+Grace period
+2
+Auto reboot before deadline
+No
+Assignments
+Edit
+Included groups
+Group
+Status
+Filter
+Filter mode
+ACME-Standard
+Active
+None
+None
+Excluded groups
+Group
+Status
+ACME-Pilot-Devices
+Active
