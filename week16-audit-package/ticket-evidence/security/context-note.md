@@ -1,0 +1,2 @@
+This evidence is from my Week 14 security baseline work. I compared the instructor-provided Intune firewall policy evidence with the endpoint results and documented a difference between the earlier local settings and the policy. I later verified the current firewall state with Get-NetFirewallProfile using the ActiveStore and confirmed the main settings matched, which shows that I can verify a security finding with evidence instead of assuming the first result tells the whole story.
+

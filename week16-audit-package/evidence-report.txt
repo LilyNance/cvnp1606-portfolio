@@ -1,0 +1,121 @@
+﻿=== CVNP1606-W16 Evidence Report (Capstone) ===
+Generated : 2026-12-09 13:51:02
+Host      : CVNP1606-LAB
+
+[HEALTH-REPORT.PS1]
+  health-report.ps1 : FOUND
+  Running health-report.ps1 output below:
+  ------------------------------------------------------------
+  === OS VERSION ===
+  
+  
+  WindowsProductName : Windows 10 Pro
+  WindowsVersion     : 2009
+  OsArchitecture     : 64-bit
+  
+  
+  
+  
+  === DEFENDER STATUS ===
+  
+  
+  AntivirusEnabled          : True
+  RealTimeProtectionEnabled : True
+  AMRunningMode             : Normal
+  
+  
+  
+  
+  === FIREWALL PROFILES ===
+  
+  
+  Name    : Domain
+  Enabled : True
+  
+  Name    : Private
+  Enabled : True
+  
+  Name    : Public
+  Enabled : True
+  
+  
+  
+  
+  === LOCAL ADMINISTRATORS ===
+  
+  
+  Name            : AzureAD\LilyNance
+  PrincipalSource : AzureAD
+  
+  Name            : cvnp1606-lab\acme.com
+  PrincipalSource : Local
+  
+  Name            : cvnp1606-lab\Administrator
+  PrincipalSource : Local
+  
+  Name            : S-1-12-1-1872299928-1336791555-1518598057-3657491115
+  PrincipalSource : AzureAD
+  
+  Name            : S-1-12-1-3536348267-1081966435-2263839420-3276233968
+  PrincipalSource : AzureAD
+  
+  
+  
+  
+  === BITLOCKER STATUS ===
+  BitLocker Drive Encryption: Configuration Tool version 10.0.26100
+  Copyright (C) 2013 Microsoft Corporation. All rights reserved.
+  
+  Volume C: []
+  [OS Volume]
+  
+      Size:                 58.95 GB
+      BitLocker Version:    None
+      Conversion Status:    Fully Decrypted
+      Percentage Encrypted: 0.0%
+      Encryption Method:    None
+      Protection Status:    Protection Off
+      Lock Status:          Unlocked
+      Identification Field: None
+      Key Protectors:       None Found
+  
+  
+  === DISK SPACE ===
+  
+  
+  Used : 37274320896
+  Free : 26025062400
+  
+  
+  
+  
+  === RECENT CRITICAL EVENTS (last 7 days) ===
+  
+  TimeCreated           LevelDisplayName ProviderName                         
+  -----------           ---------------- ------------                         
+  12/9/2026 12:47:12 PM Error            Microsoft-Windows-WindowsUpdateClient
+  12/9/2026 12:36:23 PM Error            Microsoft-Windows-WindowsUpdateClient
+  12/9/2026 11:40:21 AM Error            Service Control Manager              
+  12/9/2026 11:38:37 AM Error            Microsoft-Windows-Security-SPP       
+  12/9/2026 11:38:24 AM Error            Microsoft-Windows-Security-SPP       
+  
+  
+  ------------------------------------------------------------
+
+[HEALTH-REPORT-OUTPUT.TXT]
+  health-report-output.txt : FOUND (4362 bytes)
+
+[TICKET-EVIDENCE FOLDER]
+  ticket-evidence/ : FOUND (3 file(s))
+    cloud
+    local
+    security
+
+[REQUIRED FILES]
+  health-report.ps1 : FOUND (1261 bytes)
+  health-report-output.txt : FOUND (4362 bytes)
+  ai-validation.md : FOUND (768 bytes)
+  portfolio-defense-notes.md : FOUND (2490 bytes)
+  README.md : FOUND (3160 bytes)
+
+Commit this file (evidence-report.txt) to your GitHub repo under week16-audit-package/.
